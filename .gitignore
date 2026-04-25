@@ -1,0 +1,49 @@
+# ==============================
+# SECRETOS — NUNCA SUBIR
+# ==============================
+.env
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.Python
+dist/
+build/
+*.egg-info/
+
+# ==============================
+# Node / Frontend
+# ==============================
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.lock
+
+# ==============================
+# Docker
+# ==============================
+.dockerignore
+
+# ==============================
+# Sistema / IDE
+# ==============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
